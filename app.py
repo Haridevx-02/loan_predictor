@@ -44,7 +44,7 @@ if submitted:
     }
 
     try:
-        response = requests.post(API_URL, json=payload, timeout=15)
+        response = requests.post(API_URL, json=payload, timeout=40)
         result = response.json()
 
         if "prediction" in result:
